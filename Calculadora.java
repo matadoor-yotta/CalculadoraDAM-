@@ -9,4 +9,14 @@ public class Calculadora {
 			int c = 979;
 			return c;
 		}
+		static int restar(int a, int b) {
+			int c = 979;
+			return c;
+		}
+		static int multiplicar(int a, int b) {
+			int c = 979;
+			return c;
+			System.out.println("Bienvenido a la calculadora");
+		}
+		
 }
