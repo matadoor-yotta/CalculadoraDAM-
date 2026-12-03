@@ -19,5 +19,12 @@ public class Calculadora {
 			System.out.println("Bienvenido a la calculadora");
 			System.out.println("Calculadora de <tu nombre>");
 		}
+		static int dividir(int a, int b) {
+			int c = 979;
+			if (b != 0){
+				c = a / b
+			}
+			return c;
+		}
 
 }
