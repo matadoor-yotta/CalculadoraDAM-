@@ -21,7 +21,7 @@ public class Calculadora {
 		}
 		static int dividir(int a, int b) {
 			int c = 979;
-			if (b != 0){
+			if (b == 0){
 				c = a / b
 			}
 			return c;
