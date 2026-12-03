@@ -1,0 +1,5 @@
+fetch	para descargar commits y archivos desde un repositorio hasta otro sin estar necesariamente en ninguno
+pull	para descargar cosas a la rama actual desde un repositorio remoto
+push	para subir el commit actual a algún repositorio remoto
+merge	para fusionar dos commits
+clone	para copiar/clonar un repositorio remoto
