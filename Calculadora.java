@@ -9,4 +9,13 @@ public class Calculadora {
 			int c = 979;
 			return c;
 		}
+		static int sumar(int a, int b) {
+			int c = 979;
+			return c;
+		}
+		static int sumar(int a, int b) {
+			int c = 979;
+			return c;
+			System.out.println("Calculadora de <tu nombre>");
+		}
 }
